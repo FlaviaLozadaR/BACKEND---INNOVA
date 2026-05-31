@@ -6,6 +6,8 @@ const path = require('path');
 const authRoutes = require('./routes/auth');
 const faniRoutes = require('./routes/fani');
 const uploadRoutes = require('./routes/upload');
+const recetasRoutes = require('./routes/recetas');
+const productosRoutes = require('./routes/productos');
 
 const app = express();
 const PORT = process.env.PORT || 3001;
@@ -36,6 +38,8 @@ app.get('/api/health', (req, res) => {
 app.use('/api/auth', authRoutes);
 app.use('/api/fani', faniRoutes);
 app.use('/api/upload', uploadRoutes);
+app.use('/api/recetas', recetasRoutes);
+app.use('/api/productos', productosRoutes);
 
 // Servir archivos subidos desde /uploads
 app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
