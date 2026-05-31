@@ -1,0 +1,18 @@
+# Normalize line endings and mark binaries
+* text=auto
+
+# Force LF for text-based source files in the repository
+*.js   text eol=lf
+*.jsx  text eol=lf
+*.json text eol=lf
+*.md   text eol=lf
+*.css  text eol=lf
+package.json text eol=lf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.pdf binary
